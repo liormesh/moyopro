@@ -1,0 +1,4 @@
+# Legacy WordPress URL redirects
+/index.php/animation/*  /animation/:splat  301
+/index.php/branding/*   /branding/:splat   301
+/index.php/about-us/    /contact.html      301
